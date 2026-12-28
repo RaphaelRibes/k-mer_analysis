@@ -62,7 +62,7 @@ The `analyzeFASTQ.sh` script performs the following steps for each sample:
 2.  **Jellyfish Histo**: Generates a histogram of k-mer frequencies.
 3.  **KAT Comp**: Compares the k-mers from the sample against a haploid reference assembly.
 
-The results of the analysis are stored in subdirectories within `/lustre/USER/K-MERS/results`.
+The results of the analysis are stored in subdirectories within `/lustre/user/K-MERS/results`.
 
 ### 2. Plotting the Results
 

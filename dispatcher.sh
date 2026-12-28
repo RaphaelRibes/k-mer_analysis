@@ -17,7 +17,7 @@ SCRIPT_DIR=$(dirname "$(readlink -f "$0")")
 RAW_FASTQS=/storage/replicated/cirad/projects/GE2POP/2024_AGRODIV/01_raw_data/01_preliminary_data/RAW_FASTQS
 OUTPUTDIR=$RAW_FASTQS/analyses
 
-# For each folders in /lustre/USER/GenomAsm4pg/results
+# For each folders in /lustre/user/GenomAsm4pg/results
 for folder in $RAW_FASTQS/*; do
     # Check if the folder is a directory
     if [ -d "$folder" ]; then

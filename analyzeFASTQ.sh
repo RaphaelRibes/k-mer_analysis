@@ -22,7 +22,7 @@ FOLDER_PATH="$1"
 BASE_NAME=$(basename "$FOLDER_PATH")
 
 # Use an absolute path for the results directory
-RESULTS_BASE_DIR="/lustre/USER/K-MERS/results"
+RESULTS_BASE_DIR="/lustre/user/K-MERS/results"
 RESULTS_DIR="${RESULTS_BASE_DIR}/${BASE_NAME}"
 
 # The previous check for pixi.toml is no longer needed since we are using an absolute path for the working directory
